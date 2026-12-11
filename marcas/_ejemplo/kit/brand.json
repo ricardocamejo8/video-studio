@@ -1,0 +1,13 @@
+{
+  "font": "Arial",
+  "font_file": "",
+  "colors": {"primary": "FF8A1F", "text": "FFFFFF", "outline": "0C1E42", "background": "0C1E42"},
+  "logo": "",
+  "logo_position": "top-right",
+  "logo_scale": 160,
+  "logo_opacity": 0.9,
+  "safe_margin": 48,
+  "lang": "es",
+  "styles": {"caption": {"font": "Arial", "size": 28, "colour": "FFFFFF", "box": false, "position": "bottom"}},
+  "caption": {"size": 28, "position": "bottom", "animate": "pop", "karaoke": true, "bold": true}
+}

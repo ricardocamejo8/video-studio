@@ -1,0 +1,19 @@
+{
+  "video": {"ancho": 1080, "alto": 1920, "fps": 30, "cola_s": 1.0, "fundido_cuadros": 8},
+  "voz": "voz.wav",
+  "palabras": "palabras.json",
+  "colores": {"texto": "#FFFFFF", "contorno": "#0C1E42", "acento": "#FF8A1F", "placa": "#0C1E42"},
+  "planos": [
+    {"imagen": "img/01.png", "corte": null, "mov": "zoom_in"},
+    {"imagen": "img/02.png", "corte": "Primero", "mov": "pan_der", "fuerza": 0.06},
+    {"imagen": "img/03.png", "corte": "Después", "mov": "zoom_out"},
+    {"imagen": "img/04.png", "corte": "Y al", "mov": "zoom_in", "fuerza": 0.1}
+  ],
+  "rotulos": [
+    {"texto": "Video animado, hecho en casa", "en": "Esto"},
+    {"texto": "1 · El guion", "en": "Primero"},
+    {"texto": "2 · La voz manda", "en": "Después"},
+    {"texto": "3 · Revisar y entregar", "en": "revisas"}
+  ],
+  "subtitulos": {"activo": true, "tamano": 66, "max_palabras": 4, "y": 0.74, "resaltar": ["ritmo"]}
+}

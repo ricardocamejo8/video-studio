@@ -1,0 +1,37 @@
+# Secretos: nunca a git
+.env
+*.env.local
+!.env.ejemplo
+
+# Tu trabajo es tuyo: no se sube
+marcas/*
+!marcas/_ejemplo/
+marcas/_ejemplo/proyectos/*
+!marcas/_ejemplo/proyectos/.gitkeep
+marcas/_ejemplo/listos/*/*
+!marcas/_ejemplo/listos/*/.gitkeep
+referencias/*/*
+!referencias/*/.gitkeep
+
+# Repos de terceros (los baja instalar.sh)
+_repos/
+
+# Salidas del demo
+ejemplo/demo-animado/img/
+ejemplo/demo-animado/voz.wav
+ejemplo/demo-animado/palabras.json
+ejemplo/demo-animado/salida/
+
+# Media y basura en general
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.mp3
+*.opus
+*.aiff
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+node_modules/
