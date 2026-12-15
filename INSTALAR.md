@@ -82,5 +82,8 @@ Hace un video de 14 s con voz IA, 4 imágenes, rótulos y subtítulos. Ábrelo (
 ## 6. Cierre
 
 1. `bash instalar/doctor.sh` debe terminar en `0 faltan`.
-2. Pide que **reinicie Claude Code** (cerrar y abrir) para que carguen las skills.
-3. Siguiente paso: crear su primera marca (`CLAUDE.md` → "Crear una marca").
+2. Pide que **reinicie Claude Code** (cerrar y abrir) para que carguen las skills, y que la sesión nueva la abra **dentro de la carpeta del estudio** (`cd $ESTUDIO && claude`, o elegir esa carpeta en la app). Así carga el `CLAUDE.md` del estudio.
+3. Dile qué puede pedir en la sesión nueva:
+   - *"¿Qué tipos de video puedo hacer?"*: muestra el catálogo ([CATALOGO.md](CATALOGO.md)).
+   - *"Crea mi marca"*: arma su kit de colores, fuentes y logo (`CLAUDE.md` → "Crear una marca").
+   - *"Corre el demo animado"*: hace un video de prueba en un minuto.

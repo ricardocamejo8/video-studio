@@ -8,7 +8,7 @@ No uses APIs de generación de video salvo que se pida.
 
 Si `~/.claude/skills/ghost-editor` o `~/.venvs/estudio` no existen, o `bash instalar/doctor.sh` reporta faltantes: ofrece instalar con **"Lee INSTALAR.md e instala el estudio paso a paso"**. Si `marcas/` solo tiene `_ejemplo/`, ofrece crear la primera marca (ver "Crear una marca").
 
-Si quien lo usa no sabe por dónde empezar, muéstrale en 5 líneas qué puede pedir (tabla "Qué módulo hace qué") y ofrece el demo: `bash ejemplo/demo-animado/hacer_demo.sh`.
+Si quien lo usa no sabe por dónde empezar, o pregunta qué puede hacer, qué tipos de video o qué estilos hay: lee `CATALOGO.md` y muéstraselo resumido (formatos primero, luego estilos), pregúntale qué quiere lograr y recomiéndale 2 o 3 opciones. Pídele siempre un video de referencia (`referencias/videos/`) y ofrece el demo: `bash ejemplo/demo-animado/hacer_demo.sh`.
 
 ## Carpetas
 
@@ -23,6 +23,7 @@ marcas/<marca>/            una por marca o canal; cada una es un mundo aparte
   listos/<red>/            entregables: reels/ shorts/ youtube/ tiktok/ linkedin/
 referencias/               material para estudiar estilos (videos/, imagenes/, audio/); ver referencias/README.md
 recetas/                   cómo se hace cada tipo de video: léela antes de empezar uno
+CATALOGO.md                todos los tipos de video y estilos que se pueden pedir
 herramientas/              voz_ia.py, palabras.py, animar_por_voz.py (corren con ~/.venvs/estudio/bin/python)
 _plantillas/               brief, estilo, ficha, tomas, serie, episodios
 ```

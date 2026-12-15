@@ -21,6 +21,29 @@ Le dices *"edita este video como reel"* o *"hazme un video animado con esta voz"
 
 Todo corre en tu máquina. Nada se sube a internet salvo que tú lo pidas (por ejemplo, si eliges una voz de ElevenLabs).
 
+## La forma más fácil: pásale el enlace a tu Claude Code
+
+Abre Claude Code (en cualquier carpeta) y escríbele:
+
+> Instala este estudio de video: https://github.com/ricardocamejo8/video-studio
+
+Tu Claude Code lee esta página, descarga el estudio y te guía paso a paso: te explica qué va a instalar, te pide permiso antes de cada cosa y te avisa cuando necesita algo de ti. Tú solo apruebas.
+
+Cuando termine, abre Claude Code **dentro de la carpeta del estudio** y pregúntale:
+
+> ¿Qué tipos de video puedo hacer con este estudio?
+
+Te muestra el [catálogo](CATALOGO.md) con los formatos y los estilos, y te ayuda a elegir. Funciona mejor si le das un **video de referencia** de lo que quieres lograr: guárdalo en `referencias/videos/` y díselo.
+
+### Para Claude Code: si te dieron solo este enlace
+
+Instrucciones para el asistente que recibe este enlace con un pedido de instalar. Muestra cada paso a la persona y pide su OK antes de correrlo.
+
+1. Pregunta dónde guardar el estudio. Propón `~/video-studio` (la ruta no puede tener espacios).
+2. Descárgalo: `git clone https://github.com/ricardocamejo8/video-studio.git ~/video-studio`. Si `git` no existe en una Mac, macOS ofrece instalar las herramientas de línea de comandos: que la persona acepte y vuelva.
+3. Lee `~/video-studio/INSTALAR.md` y síguelo paso a paso, con `$ESTUDIO=~/video-studio`.
+4. Al terminar, dile a la persona que abra una sesión nueva de Claude Code dentro de `~/video-studio`. Ahí se carga el `CLAUDE.md` del estudio, con sus reglas y su catálogo.
+
 ## Requisitos
 
 - **Mac con chip Apple (M1 o más nuevo)**: es la versión oficial y la probada. Recomendado: 16 GB de RAM y 30 GB libres.
@@ -28,7 +51,7 @@ Todo corre en tu máquina. Nada se sube a internet salvo que tú lo pidas (por e
 - [Claude Code](https://claude.com/claude-code) instalado, con una cuenta de Claude que lo incluya.
 - [Homebrew](https://brew.sh) en Mac. Pide tu contraseña, así que lo instalas tú.
 
-## Instalación (3 pasos)
+## Instalación a mano (3 pasos)
 
 1. **Descarga el repo** en una carpeta **sin espacios** en el nombre:
    ```bash
@@ -71,7 +94,7 @@ video-studio/
 
 ¿Quieres probar sin grabar nada? Pide *"Corre el demo animado"*. Eso hace un video de 14 s con voz IA, imágenes, rótulos y subtítulos en `ejemplo/demo-animado/salida/`.
 
-Más ideas en [recetas/](recetas/README.md).
+Más ideas en el [catálogo](CATALOGO.md) y en [recetas/](recetas/README.md).
 
 ## Privacidad
 
